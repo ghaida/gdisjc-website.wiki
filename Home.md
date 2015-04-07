@@ -1,4 +1,4 @@
-## Welcome to the gdisjc-website wiki!
+### ## Welcome to the gdisjc-website wiki!
 
 We can use this to lay out our different pages, post pictures or sketches for components, and track our general planning!
 
