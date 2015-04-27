@@ -1,1 +1,1 @@
-![](https://github.com/arc6789/GDI-Maps/blob/master/all-icons.png)Designs for Icons?
+![](https://github.com/arc6789/GDI-Maps/blob/master/all-icons.png) Some Icon designs? Any one have any better ideas?!
